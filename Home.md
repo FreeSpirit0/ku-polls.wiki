@@ -2,4 +2,4 @@
 [Vision Statement](../../ku-polls/wiki/Vision%20Statement)   
 
 [Requirements](../../ku-polls/wiki/Requirements)   
-* [Iteration 1 Plan](../../ku-polls/wiki/Iteration%1%Plan)
+* [Iteration 1 Plan](../../ku-polls/wiki/Iteration%201%20Plan)
