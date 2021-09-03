@@ -1,3 +1,5 @@
 # KU Polls Project Wiki
-* [Vision Statement](../../ku-polls/wiki/Vision%20Statement)
-* [Requirements](../../ku-polls/wiki/Requirements)
+[Vision Statement](../../ku-polls/wiki/Vision%20Statement)   
+
+[Requirements](../../ku-polls/wiki/Requirements)   
+* [Iteration 1 Plan](../../ku-polls/wiki/Iteration%1%Plan)
