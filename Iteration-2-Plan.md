@@ -8,3 +8,4 @@ Improve navigation and page layout, add an end date for voting on a poll and ext
 * All unit tests pass.
 * Polls can only be voted when they can vote.
 * Page layout and css components are easy to read.
+* Configuration data are externalized
